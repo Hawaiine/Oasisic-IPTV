@@ -563,7 +563,7 @@
         "display_name": "广东珠江",
         "category": "local",
         "tvg_id": "GDTVZJ",
-        "epg_id": "广东珠江",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/GDTVZJ.png"
     },
     {
@@ -571,7 +571,7 @@
         "display_name": "广东公共",
         "category": "local",
         "tvg_id": "GDGG",
-        "epg_id": "广东公共",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/GDGG.png"
     },
     {
@@ -579,7 +579,7 @@
         "display_name": "广东新闻",
         "category": "local",
         "tvg_id": "GDXW",
-        "epg_id": "广东新闻",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/GDXW.png"
     },
     {
@@ -637,7 +637,7 @@
         "display_name": "上海新闻综合",
         "category": "local",
         "tvg_id": "SHXW",
-        "epg_id": "上海新闻综合",
+        "epg_id": null,
         "tvg_logo": ""
     },
     {
@@ -645,7 +645,7 @@
         "display_name": "上海都市",
         "category": "local",
         "tvg_id": "SHDS",
-        "epg_id": "上海都市",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/SHDS.png"
     },
     {
@@ -1005,7 +1005,7 @@
         "display_name": "广东体育",
         "category": "sports",
         "tvg_id": "GDSports",
-        "epg_id": "广东体育",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/GDSports.png"
     },
     {
@@ -1469,7 +1469,7 @@
         "display_name": "怀旧剧场",
         "category": "local",
         "tvg_id": "561380",
-        "epg_id": null,
+        "epg_id": "587146",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561380.png",
         "priority": 60,
         "notes": "long-tail"
@@ -1529,7 +1529,7 @@
         "display_name": "杭州影视",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "杭州影视",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1609,7 +1609,7 @@
         "display_name": "江苏影视",
         "category": "local",
         "tvg_id": "江苏影视",
-        "epg_id": null,
+        "epg_id": "江苏影视",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8%A7%86.png",
         "priority": 60,
         "notes": "long-tail"
@@ -1679,7 +1679,7 @@
         "display_name": "河南公共",
         "category": "local",
         "tvg_id": "河南公共",
-        "epg_id": "河南公共",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png",
         "priority": 60,
         "notes": "long-tail"
@@ -1889,7 +1889,7 @@
         "display_name": "甘肃文化影视",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "甘肃文化影视",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1949,7 +1949,7 @@
         "display_name": "福建少儿",
         "category": "local",
         "tvg_id": "福建少儿",
-        "epg_id": null,
+        "epg_id": "福建少儿",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png",
         "priority": 60,
         "notes": "long-tail"
@@ -1969,7 +1969,7 @@
         "display_name": "第一剧场",
         "category": "local",
         "tvg_id": "561377",
-        "epg_id": null,
+        "epg_id": "587143",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561377.png",
         "priority": 60,
         "notes": "long-tail"
@@ -2129,7 +2129,7 @@
         "display_name": "风云剧场",
         "category": "local",
         "tvg_id": "561378",
-        "epg_id": null,
+        "epg_id": "587144",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561378.png",
         "priority": 60,
         "notes": "long-tail"
@@ -2139,7 +2139,7 @@
         "display_name": "风云音乐",
         "category": "local",
         "tvg_id": "561376",
-        "epg_id": null,
+        "epg_id": "587142",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561376.png",
         "priority": 60,
         "notes": "long-tail"
@@ -2269,7 +2269,7 @@
         "display_name": "武术世界",
         "category": "sports",
         "tvg_id": "561391",
-        "epg_id": "武术世界",
+        "epg_id": "583713",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561391.png",
         "priority": 60,
         "notes": "long-tail"
@@ -2279,7 +2279,7 @@
         "display_name": "风云足球",
         "category": "sports",
         "tvg_id": "561408",
-        "epg_id": null,
+        "epg_id": "587788",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561408.png",
         "priority": 60,
         "notes": "long-tail"
@@ -2319,7 +2319,7 @@
         "display_name": "CCTV-世界地理",
         "category": "cctv",
         "tvg_id": "561379",
-        "epg_id": null,
+        "epg_id": "587145",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561379.png",
         "priority": 55,
         "notes": "curated"
@@ -2329,7 +2329,7 @@
         "display_name": "CCTV-女性时尚",
         "category": "cctv",
         "tvg_id": "561382",
-        "epg_id": null,
+        "epg_id": "587148",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561382.png",
         "priority": 55,
         "notes": "curated"
@@ -2389,7 +2389,7 @@
         "display_name": "CCTV-央视台球",
         "category": "cctv",
         "tvg_id": "561390",
-        "epg_id": null,
+        "epg_id": "587153",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/561390.png",
         "priority": 55,
         "notes": "curated"
