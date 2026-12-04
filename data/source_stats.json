@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04 05:18:43",
+  "updated_at": "2026-12-04 18:54:21",
   "sources": {
     "fanmingming-ipv6": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -13,7 +13,7 @@
       "suggest_disable": false
     },
     "yuechan-cn": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -23,7 +23,7 @@
       "suggest_disable": false
     },
     "guovin-iptv-api": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -33,17 +33,17 @@
       "suggest_disable": false
     },
     "zbds-iptv4": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
       "last_fail": "",
-      "last_count": 281,
+      "last_count": 319,
       "last_error": "",
       "suggest_disable": false
     },
     "suxuang-ipv6": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -53,7 +53,7 @@
       "suggest_disable": false
     },
     "iptv-org-hk": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -63,7 +63,7 @@
       "suggest_disable": false
     },
     "iptv-org-tw": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -73,7 +73,7 @@
       "suggest_disable": false
     },
     "iptv-org-cn": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -83,7 +83,7 @@
       "suggest_disable": false
     },
     "ccsh-hotel": {
-      "ok": 109,
+      "ok": 110,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -93,7 +93,7 @@
       "suggest_disable": false
     },
     "fanmingming-itv": {
-      "ok": 106,
+      "ok": 107,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -103,17 +103,17 @@
       "suggest_disable": false
     },
     "hujingguang-cntv": {
-      "ok": 106,
+      "ok": 107,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
       "last_fail": "",
-      "last_count": 51,
+      "last_count": 49,
       "last_error": "",
       "suggest_disable": false
     },
     "yang-gather": {
-      "ok": 106,
+      "ok": 107,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -123,27 +123,27 @@
       "suggest_disable": false
     },
     "zilong-best": {
-      "ok": 106,
+      "ok": 107,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
       "last_fail": "",
-      "last_count": 529,
+      "last_count": 541,
       "last_error": "",
       "suggest_disable": false
     },
     "tianmutnt": {
-      "ok": 106,
+      "ok": 107,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
       "last_fail": "",
-      "last_count": 427,
+      "last_count": 461,
       "last_error": "",
       "suggest_disable": false
     },
     "suxuang-ipv4": {
-      "ok": 105,
+      "ok": 106,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -153,27 +153,27 @@
       "suggest_disable": false
     },
     "mymsnn-tier-a": {
-      "ok": 105,
+      "ok": 106,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
       "last_fail": "",
-      "last_count": 68,
+      "last_count": 67,
       "last_error": "",
       "suggest_disable": false
     },
     "mymsnn-tier-b": {
-      "ok": 105,
+      "ok": 106,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
       "last_fail": "",
-      "last_count": 56,
+      "last_count": 57,
       "last_error": "",
       "suggest_disable": false
     },
     "jonhncatt-verified": {
-      "ok": 103,
+      "ok": 104,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -192,17 +192,17 @@
       "suggest_disable": false
     },
     "zhi35-iptv": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
       "last_fail": "",
-      "last_count": 329,
+      "last_count": 336,
       "last_error": "",
       "suggest_disable": false
     },
     "wwb521-live": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -212,7 +212,7 @@
       "suggest_disable": false
     },
     "bigbiggrandg": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -222,7 +222,7 @@
       "suggest_disable": false
     },
     "kimentanm-aptv": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -232,7 +232,7 @@
       "suggest_disable": false
     },
     "ccsh-live-lite": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -242,7 +242,7 @@
       "suggest_disable": false
     },
     "zbefine-iptv": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -252,7 +252,7 @@
       "suggest_disable": false
     },
     "cs3306-collection": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -280,7 +280,7 @@
       "suggest_disable": false
     },
     "burningc4-ipv4": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -290,7 +290,7 @@
       "suggest_disable": false
     },
     "qwerttvv-unicom": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",
@@ -300,7 +300,7 @@
       "suggest_disable": false
     },
     "qwerttvv-mobile": {
-      "ok": 99,
+      "ok": 100,
       "fail": 0,
       "consecutive_fail": 0,
       "last_ok": "2026-12-04",

@@ -122,10 +122,10 @@ https://livestream-bt.nmtv.cn/nmtv/2315general.m3u8?txSecret=4971666599ef9411629
 http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 #EXTINF:-1 group-title="各省市",AMC电影台
 http://122.117.71.103:8559/http/61.222.53.250:8092/upload/115/AMC_TS-1111_1.m3u8
+#EXTINF:-1 group-title="各省市",AMC音乐
+https://AMChls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="各省市",CAT电影
 http://litv.zapi.us.kg/?id=4gtv-4gtv076
-#EXTINF:-1 group-title="各省市",CGNT 新闻
-https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 tvg-id="CHC高清电影" group-title="各省市",CHC 电影
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002065/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-id="CHC电影" group-title="各省市",CHC电影
@@ -405,9 +405,9 @@ http://110.153.180.106:55555/out_4/index.m3u8
 #EXTINF:-1 group-title="各省市",会东综合
 http://112.45.133.129:90/live/xwzh.m3u8
 #EXTINF:-1 tvg-id="余姚新闻综合" group-title="各省市",余姚新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 tvg-id="余姚综合" group-title="各省市",余姚综合
-https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?
 #EXTINF:-1 tvg-id="杭州余杭综合" group-title="各省市",余杭综合
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 #EXTINF:-1 group-title="各省市",倪珍英语新闻
@@ -434,6 +434,8 @@ http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
 http://tvpull.dxhmt.cn:9081/tv/10225-1.m3u8
 #EXTINF:-1 tvg-id="兴隆综合" group-title="各省市",兴隆综合
 https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="兵团五师双河影" group-title="各省市",兵团五师双河影
+https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
 #EXTINF:-1 tvg-id="兵团五师双河新闻综合" group-title="各省市",兵团五师双河新闻综合
 http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
 #EXTINF:-1 tvg-id="兵团八师石河子新闻综合" group-title="各省市",兵团八师石河子新闻综合
@@ -520,8 +522,6 @@ http://39.135.138.58:18890/PLTV/88888888/224/3221226231/index.m3u8
 http://39.135.138.58:18890/PLTV/88888888/224/3221226226/index.m3u8
 #EXTINF:-1 tvg-id="卡酷动画" group-title="各省市",卡酷动画
 http://[2409:8087:1a15:10d1::33]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8
-#EXTINF:-1 group-title="各省市",卢氏综合
-http://live.dxhmt.cn:9081/tv/11224-1.m3u8
 #EXTINF:-1 tvg-id="卫辉综合" group-title="各省市",卫辉综合
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226538/index.m3u8
 #EXTINF:-1 group-title="各省市",双流综合
@@ -548,7 +548,7 @@ http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A
 https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 #EXTINF:-1 tvg-id="周口新闻综合" group-title="各省市",周口新闻综合
 https://stream1.freetv.fun/zhou-kou-xin-wen-zong-he-1.m3u8
-#EXTINF:-1 group-title="各省市",周星驰电影
+#EXTINF:-1 tvg-id="周星驰电影" group-title="各省市",周星驰电影
 https://live.metshop.top/huya/11342412
 #EXTINF:-1 group-title="各省市",哆啦A梦“动漫”
 https://cdn.ttvb.eu.org/huya/11601963
@@ -557,8 +557,8 @@ https://stream.hrbtv.net/ylpd/sd/live.m3u8
 #EXTINF:-1 tvg-id="哈尔滨影视" group-title="各省市",哈尔滨影视
 http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="哈尔滨新闻综合" group-title="各省市",哈尔滨新闻综合
-https://stream1.freetv.fun/ha-er-bin-xin-wen-zong-he-4.m3u8
-#EXTINF:-1 group-title="各省市",哈尔滨生活
+http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="哈尔滨生活" group-title="各省市",哈尔滨生活
 http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="哈尔滨资讯" group-title="各省市",哈尔滨资讯
 http://stream.hrbtv.net/zxpd/sd/live.m3u8
@@ -693,7 +693,7 @@ https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV64.m3u8
 #EXTINF:-1 tvg-id="YanG-1989" group-title="各省市",少儿动漫
 http://[2409:8087:5e00:24::2d]:6610/000000001000/1/8145334647720731271/index.m3u8?channel-id=wasusyt&Contentid=8145334647720731271&livemode=1&stbId=YanG-1989
 #EXTINF:-1 group-title="各省市",少年包青天第一部
-https://live.metshop.top/yy/1356043677
+https://live.metshop.top/huya/11352958
 #EXTINF:-1 group-title="各省市",屏边综合
 http://file.hhtv.cc/cms/videos/nmip-media/channellive/channel5/playlist.m3u8
 #EXTINF:-1 tvg-id="山东农科" group-title="各省市",山东农科
@@ -717,7 +717,7 @@ http://111.59.63.32:9901/tsfile/live/1002_1.m3u8
 #EXTINF:-1 tvg-id="嵊州新闻综合" group-title="各省市",嵊州新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 tvg-id="嵊泗综合" group-title="各省市",嵊泗综合
-http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
 #EXTINF:-1 tvg-id="嵩县综合新闻" group-title="各省市",嵩县综合新闻
 http://tvpull.dxhmt.cn:9081/tv/10325-1.m3u8?zhendhttp://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8?zhend
 #EXTINF:-1 tvg-id="巩义新闻综合" group-title="各省市",巩义新闻综合
@@ -761,7 +761,7 @@ https://gcalic.v.myalicdn.com/gc/djyqyl1_1/index.m3u8
 #EXTINF:-1 group-title="各省市",广东经济科教
 http://119.32.12.17:2901/udp/224.1.100.6:11111
 #EXTINF:-1 tvg-id="广元综合" group-title="各省市",广元综合
-https://stream1.freetv.fun/yan-yuan-zong-he-1.m3u8
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
 #EXTINF:-1 tvg-id="广安公共" group-title="各省市",广安公共
 http://live1.gatv.com.cn:85/live/GGPD.m3u8
 #EXTINF:-1 group-title="各省市",广州竞赛 # Tier:B Score:5
@@ -779,7 +779,7 @@ http://111.59.63.32:9901/tsfile/live/1005_1.m3u8
 #EXTINF:-1 tvg-id="庆元新闻综合" group-title="各省市",庆元新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
 #EXTINF:-1 tvg-id="庆元新闻综合" group-title="各省市",庆元综合
-http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="各省市",延津综合
 http://live.dxhmt.cn:9081/tv/10726-1.m3u8
 #EXTINF:-1 tvg-id="延边2" group-title="各省市",延边2
@@ -826,7 +826,7 @@ http://120.194.173.75:6060/0.ts
 http://1.94.31.214/php/hntv.php?id=ydxj
 #EXTINF:-1 tvg-id="YanG-1989" group-title="各省市",戏曲精选
 http://[2409:8087:5e00:24::2d]:6610/000000001000/1/5000000011000288012/index.m3u8?channel-id=bestzb&Contentid=5000000011000288012&livemode=1&stbId=YanG-1989
-#EXTINF:-1 group-title="各省市",成龙电影
+#EXTINF:-1 tvg-id="成龙电影" group-title="各省市",成龙电影
 https://live.metshop.top/huya/11342386
 #EXTINF:-1 tvg-id="战争电影" group-title="各省市",战争电影
 https://live.metshop.top/huya/21059574
@@ -914,7 +914,7 @@ http://file.pebtv.cn:8101/cms/videos/nmip-media/channellive/channel27/playlist.m
 http://file.pebtv.cn:8101/cms/videos/nmip-media/channellive/channel28/playlist.m3u8
 #EXTINF:-1 group-title="各省市",有线新闻
 http://iptv.4666888.xyz/iptv2A.php?id=31
-#EXTINF:-1 group-title="各省市",朝天综合
+#EXTINF:-1 tvg-id="朝天综合" group-title="各省市",朝天综合
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
 #EXTINF:-1 tvg-id="朝阳新闻综合" group-title="各省市",朝阳新闻综合
 http://120.76.248.139/live/bfgd/4200000282.m3u8
@@ -922,7 +922,7 @@ http://120.76.248.139/live/bfgd/4200000282.m3u8
 http://[2409:8087:2001:20:2800:0:df6e:eb04]:80/PLTV/1/224/3221230435/1.m3u8
 #EXTINF:-1 tvg-id="末日电影合集" group-title="各省市",末日电影合集
 https://live.metshop.top/yy/1354889019
-#EXTINF:-1 group-title="各省市",李连杰电影
+#EXTINF:-1 tvg-id="李连杰电影" group-title="各省市",李连杰电影
 https://live.metshop.top/huya/11342390
 #EXTINF:-1 tvg-id="松潘新闻综合" group-title="各省市",松潘新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8
@@ -978,7 +978,7 @@ http://stream.appwuhan.com/3tzb/sd/live.m3u8
 http://stream.appwuhan.com/4tzb/sd/live.m3u8
 #EXTINF:-1 tvg-id="武清综合" group-title="各省市",武清综合
 https://tvpull.smartwq.cn/wqlive/convergencemedia/playlist.m3u8?ztianjd
-#EXTINF:-1 group-title="各省市",武进新闻
+#EXTINF:-1 tvg-id="武进新闻" group-title="各省市",武进新闻
 https://live.wjyanghu.com/live/CH1.m3u8
 #EXTINF:-1 tvg-id="武进生活" group-title="各省市",武进生活
 http://live.wjyanghu.com/live/CH2.m3u8
@@ -1111,7 +1111,7 @@ http://devlivepull.migucloud.com/live/A2HVH5BQ_C0.flv
 #EXTINF:-1 tvg-id="洛阳综合" group-title="各省市",洛阳综合
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226542/index.m3u8
 #EXTINF:-1 tvg-id="洞头综合" group-title="各省市",洞头综合
-http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-id="济南教育" group-title="各省市",济南教育
 https://stream1.freetv.fun/ji-nan-jiao-yu-1.m3u8
 #EXTINF:-1 tvg-id="济南新闻综合" group-title="各省市",济南新闻综合
@@ -1424,7 +1424,7 @@ https://cdn.ttvb.eu.org/huya/24396428
 http://live.metshop.top/huya/21059578?cdn=alicdn
 #EXTINF:-1 tvg-id="1" group-title="各省市",电影八点档
 http://live.metshop.top/huya/880261?cdn=alicdn
-#EXTINF:-1 group-title="各省市",电影刘德华
+#EXTINF:-1 tvg-id="1" group-title="各省市",电影刘德华
 http://live.metshop.top/huya/11342424?cdn=alicdn
 #EXTINF:-1 tvg-id="1" group-title="各省市",电影功夫片
 http://live.metshop.top/huya/11352941?cdn=alicdn
@@ -1440,13 +1440,13 @@ http://live.metshop.top/huya/11601977?cdn=alicdn
 http://live.metshop.top/huya/21059574?cdn=alicdn
 #EXTINF:-1 tvg-id="1" group-title="各省市",电影搞笑喜剧
 http://live.metshop.top/huya/11342423?cdn=alicdn
-#EXTINF:-1 group-title="各省市",电影梁家辉
+#EXTINF:-1 tvg-id="1" group-title="各省市",电影梁家辉
 http://live.metshop.top/huya/11342429?cdn=alicdn
 #EXTINF:-1 tvg-id="1" group-title="各省市",电影犯罪片
 http://live.metshop.top/huya/11352974?cdn=alicdn
 #EXTINF:-1 tvg-id="1" group-title="各省市",电影蜘蛛侠
 http://live.metshop.top/huya/21059599?cdn=alicdn
-#EXTINF:-1 group-title="各省市",电影谍战
+#EXTINF:-1 tvg-id="1" group-title="各省市",电影谍战
 http://live.metshop.top/huya/21059585?cdn=alicdn
 #EXTINF:-1 tvg-id="1" group-title="各省市",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
@@ -1458,7 +1458,7 @@ http://live.metshop.top/huya/11352884?cdn=alicdn
 https://cdn.ttvb.eu.org/huya/21277391
 #EXTINF:-1 group-title="各省市",电视剧•2“解说”
 https://cdn.ttvb.eu.org/huya/25018873
-#EXTINF:-1 group-title="各省市",番禺综合
+#EXTINF:-1 tvg-id="番禺综合" group-title="各省市",番禺综合
 http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
 #EXTINF:-1 tvg-id="登封综合" group-title="各省市",登封综合
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226661/index.m3u8
@@ -1515,7 +1515,7 @@ http://[2409:8087:5e00:24::2d]:6610/000000001000/1/5595720619887440144/index.m3u
 #EXTINF:-1 group-title="各省市",纪实人文
 http://gslbserv.itv.cmvideo.cn/1000000005000265021/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265021&livemode=1&stbId=3
 #EXTINF:-1 tvg-id="绍兴公共" group-title="各省市",绍兴公共
-http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
+https://stream1.freetv.fun/shao-xing-gong-gong-1.m3u8
 #EXTINF:-1 tvg-id="绍兴文化影视" group-title="各省市",绍兴文化影视
 https://stream1.freetv.fun/shao-xing-wen-hua-ying-shi-1.m3u8
 #EXTINF:-1 tvg-id="绍兴文化影视" group-title="各省市",绍兴文化影院
@@ -1560,8 +1560,8 @@ http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 https://cdn.ttvb.eu.org/huya/16913382
 #EXTINF:-1 tvg-id="苍南新闻综合" group-title="各省市",苍南新闻综合
 https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
-#EXTINF:-1 group-title="各省市",苏州4K
-https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
+#EXTINF:-1 tvg-id="苏州4K" group-title="各省市",苏州4K
+https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-id="苏州新闻综合" group-title="各省市",苏州4k
 https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 #EXTINF:-1 tvg-id="苏州文化生活" group-title="各省市",苏州文化生活
@@ -1587,7 +1587,7 @@ http://183.64.181.25:40023/rongchang01.m3u8
 #EXTINF:-1 tvg-id="荥经综合" group-title="各省市",荥经综合
 https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
 #EXTINF:-1 tvg-id="荥阳综合" group-title="各省市",荥阳综合
-http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
+http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend
 #EXTINF:-1 group-title="各省市",莆田公共
 http://api.mydianshijia.com/gslb/live?stream_id=py_pt2&type=.m3u8
 #EXTINF:-1 group-title="各省市",莆田综合
@@ -1597,8 +1597,8 @@ http://live.dxhmt.cn:9081/tv/10724-1.m3u8
 #EXTINF:-1 tvg-id="萧山新闻综合" group-title="各省市",萧山新闻综合
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-id="萧山生活" group-title="各省市",萧山生活
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
-#EXTINF:-1 group-title="各省市",萧山综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+#EXTINF:-1 tvg-id="萧山综合" group-title="各省市",萧山综合
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-id="蓬安新闻综合" group-title="各省市",蓬安新闻综合
 http://palive.patv123.com:8091/live/xwpd_800K.m3u8
@@ -1610,8 +1610,6 @@ http://ls.qingting.fm/live/2810.m3u8
 http://59.51.68.40:1936/live/3.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="衢江新闻综合" group-title="各省市",衢江新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
-#EXTINF:-1 group-title="各省市",襄城综合
-http://live.dxhmt.cn:9081/tv/11025-1.m3u8
 #EXTINF:-1 group-title="各省市",襄汾综合
 http://7sycrzf7.live.sxmty.com/live/hls/da9222d15ce7491d85fe3519e5201df5/af161dfd2a434b22b3b75fdd72fb9038-1.m3u8
 #EXTINF:-1 tvg-id="西华综合" group-title="各省市",西华综合
@@ -1726,8 +1724,10 @@ https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="邯郸新闻综合" group-title="各省市",邯郸新闻
 https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="邯郸科教" group-title="各省市",邯郸科教
+#EXTINF:-1 tvg-id="邯郸科技教育" group-title="各省市",邯郸科技教育
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="邯郸科教" group-title="各省市",邯郸科教
+https://jwliveqxzb.hebyun.com.cn/hdkj/hdkj.m3u8
 #EXTINF:-1 group-title="各省市",邵氏影院
 http://www.goodiptv.club/douyu/4246519
 #EXTINF:-1 tvg-id="郏县综合" group-title="各省市",郏县综合
@@ -1764,7 +1764,7 @@ http://cm-wshls.homecdn.com/live/2aa50.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV70.m3u8
 #EXTINF:-1 group-title="各省市",长垣综合
 http://live.dxhmt.cn:9081/tv/10728-1.m3u8
-#EXTINF:-1 group-title="各省市",长子综合
+#EXTINF:-1 tvg-id="长子综合" group-title="各省市",长子综合
 https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
 #EXTINF:-1 group-title="各省市",长宁综合
 http://cnpull.sccnfb.com:80/live/123456.m3u8
@@ -1961,7 +1961,7 @@ https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBJ1" group-title="港澳台",TVB J1
 http://cdn3.163189.xyz/live/j1/stream.m3u8
 #EXTINF:-1 group-title="港澳台",TVB Plus
-http://php.jdshipin.com/TVOD/iptv.php?id=j2
+http://r.jdshipin.com/ndGgS
 #EXTINF:-1 group-title="港澳台",TVBPlus
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 #EXTINF:-1 tvg-id="TVBSNews.tw@SD" group-title="港澳台",TVBS News
@@ -1986,7 +1986,7 @@ http://live.cooltv.top/tv/tvb.php?id=2&hq
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh
 #EXTINF:-1 group-title="港澳台",TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
-#EXTINF:-1 group-title="港澳台",TVB翡翠台 1080P
+#EXTINF:-1 tvg-id="TVB翡翠台" group-title="港澳台",TVB翡翠台 1080P
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 #EXTINF:-1 tvg-id="456660" group-title="港澳台",Televen
 http://38.134.250.110:8000/play/a02i/index.m3u8
@@ -2130,8 +2130,8 @@ http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 http://101.35.240.114:88/phenix.php?id=fhzx
 #EXTINF:-1 tvg-id="凤凰香港" group-title="港澳台",凤凰香港台
 http://101.35.240.114:88/phenix.php?id=fhhk
-#EXTINF:-1 group-title="港澳台",华丽翡翠台
-http://php.jdshipin.com/TVOD/iptv.php?id=huali2
+#EXTINF:-1 tvg-id="华丽翡翠" group-title="港澳台",华丽翡翠台
+http://cdn9.163189.xyz/smt1.1.php?id=Tvbjade
 #EXTINF:-1 tvg-id="华视HD" group-title="港澳台",华视HD
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
 #EXTINF:-1 tvg-id="华视新闻" group-title="港澳台",华视新闻
@@ -4813,7 +4813,7 @@ https://live.metshop.top/yy/1354936244
 #EXTINF:-1 tvg-id="余姚姚江文化" group-title="其他",余姚姚江文化
 http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="余杭未来E" group-title="其他",余杭未来E
-http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
 #EXTINF:-1 group-title="其他",使徒行者
 https://live.metshop.top/huya/23734256
 #EXTINF:-1 group-title="其他",俄罗斯中文
@@ -4902,7 +4902,7 @@ https://hls.cntv.kcdnvip.com/asp/hls/1200/0303000a/3/default/4793c8276c184d03bc3
 https://hls.cntv.kcdnvip.com/asp/hls/1200/0303000a/3/default/9df8189c94b24b8b8bb6c69e448cc936/1200.m3u8
 #EXTINF:-1 group-title="其他",北极熊路在何方
 https://hls.cntv.kcdnvip.com/asp/hls/1200/0303000a/3/default/38321222144945faa76d79c7785346a6/1200.m3u8
-#EXTINF:-1 group-title="其他",千禧经典
+#EXTINF:-1 tvg-id="千禧经典" group-title="其他",千禧经典
 http://cdn9.163189.xyz/smt3.1.1.php?id=Tvbclassic
 #EXTINF:-1 group-title="其他",千禧经典台
 http://php.jdshipin.com:8880/smt.php?id=Tvbclassic
@@ -5484,7 +5484,7 @@ http://198.16.100.90:8278/fashiontv_twn/playlist.m3u8?tid=MABA6457047364570473&c
 http://[2409:8087:2001:20:2800:0:df6e:eb18]:80/wh7f454c46tw2856695654_946966165/ott.mobaibox.com/PLTV/3/224/3221227594/index.m3u8
 #EXTINF:-1 tvg-id="星空国际" group-title="其他",星空国际
 http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
-#EXTINF:-1 group-title="其他",晋江电视台
+#EXTINF:-1 tvg-id="晋江电视台" group-title="其他",晋江电视台
 http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
 #EXTINF:-1 tvg-id="普陀电视台" group-title="其他",普陀电视台
 https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
@@ -5898,7 +5898,7 @@ https://live.metshop.top/huya/11342435
 https://live.metshop.top/huya/29465847
 #EXTINF:-1 group-title="其他",金豺夫妇的故事
 https://hls.cntv.kcdnvip.com/asp/hls/1200/0303000a/3/default/5b71afacb8eb442d9d4a5844d3ceca15/1200.m3u8
-#EXTINF:-1 group-title="其他",鉴证实录
+#EXTINF:-1 tvg-id="鉴证实录" group-title="其他",鉴证实录
 https://live.metshop.top/huya/23903183
 #EXTINF:-1 group-title="其他",铁齿铜牙纪晓岚
 https://live.metshop.top/huya/11342396
