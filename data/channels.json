@@ -185,7 +185,7 @@
         "display_name": "CCTV-8K 超高清",
         "category": "cctv",
         "tvg_id": "CCTV8K",
-        "epg_id": "CCTV8K",
+        "epg_id": "CCTV8",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/CCTV8K.png",
         "notes": ""
     },
@@ -563,7 +563,7 @@
         "display_name": "广东珠江",
         "category": "local",
         "tvg_id": "GDTVZJ",
-        "epg_id": "广东珠江",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/GDTVZJ.png"
     },
     {
@@ -579,7 +579,7 @@
         "display_name": "广东新闻",
         "category": "local",
         "tvg_id": "GDXW",
-        "epg_id": "广东新闻",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/GDXW.png"
     },
     {
@@ -1729,7 +1729,7 @@
         "display_name": "河源公共",
         "category": "local",
         "tvg_id": "",
-        "epg_id": "河源公共",
+        "epg_id": "587167",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1809,7 +1809,7 @@
         "display_name": "海南自贸",
         "category": "local",
         "tvg_id": "",
-        "epg_id": "海南自贸",
+        "epg_id": "544309",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1859,7 +1859,7 @@
         "display_name": "热播剧场",
         "category": "local",
         "tvg_id": "",
-        "epg_id": "热播剧场",
+        "epg_id": null,
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -2009,7 +2009,7 @@
         "display_name": "经典电影",
         "category": "local",
         "tvg_id": "",
-        "epg_id": "经典电影",
+        "epg_id": null,
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
