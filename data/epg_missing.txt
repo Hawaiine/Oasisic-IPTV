@@ -1,7 +1,7 @@
 # Oasisic-IPTV EPG 缺口清单（自动生成，勿手改）
 # 格式：标准名 | 分类 | 原因（upstream-missing = 上游无此频道；upstream-no-programme = 有频道条目但无节目单）
-# 生成时间：2026-12-05 03:18:32
-# 覆盖率：210/257 = 81.7%
+# 生成时间：2026-12-06 02:56:51
+# 覆盖率：222/257 = 86.4%
 
 广东珠江 | local | upstream-missing
 广东新闻 | local | upstream-missing
@@ -33,20 +33,8 @@ J2 | gangtai | upstream-missing
 南京少儿 | local | upstream-missing
 宁夏少儿 | local | upstream-missing
 宁夏经济 | local | upstream-missing
-山西文体生活 | local | upstream-missing
-山西社会与法治 | local | upstream-missing
 广州竞赛 | local | upstream-missing
-怀旧剧场 | local | upstream-missing
-求索记录 | local | upstream-missing
+河源公共 | local | upstream-missing
 热播剧场 | local | upstream-missing
 石家庄都市 | local | upstream-missing
-第一剧场 | local | upstream-missing
 经典电影 | local | upstream-missing
-风云剧场 | local | upstream-missing
-风云音乐 | local | upstream-missing
-风云足球 | sports | upstream-missing
-CCTV-世界地理 | cctv | upstream-missing
-CCTV-女性时尚 | cctv | upstream-missing
-CCTV-发现之旅 | cctv | upstream-missing
-CCTV-老故事 | cctv | upstream-missing
-CCTV-央视台球 | cctv | upstream-missing
