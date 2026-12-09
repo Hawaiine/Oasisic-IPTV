@@ -555,7 +555,7 @@
         "display_name": "大湾区卫视",
         "category": "weishi",
         "tvg_id": "GDWQ",
-        "epg_id": null,
+        "epg_id": "大湾区卫视",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/GDWQ.png"
     },
     {
@@ -1379,7 +1379,7 @@
         "display_name": "山西影视",
         "category": "local",
         "tvg_id": "山西影视",
-        "epg_id": "山西影视",
+        "epg_id": null,
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png",
         "priority": 60,
         "notes": "long-tail"
@@ -1529,7 +1529,7 @@
         "display_name": "杭州影视",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "杭州影视",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1809,7 +1809,7 @@
         "display_name": "海南自贸",
         "category": "local",
         "tvg_id": "",
-        "epg_id": "海南自贸",
+        "epg_id": null,
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1889,7 +1889,7 @@
         "display_name": "甘肃文化影视",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "甘肃文化影视",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1949,7 +1949,7 @@
         "display_name": "福建少儿",
         "category": "local",
         "tvg_id": "福建少儿",
-        "epg_id": null,
+        "epg_id": "福建少儿",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png",
         "priority": 60,
         "notes": "long-tail"
