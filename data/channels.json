@@ -185,7 +185,7 @@
         "display_name": "CCTV-8K 超高清",
         "category": "cctv",
         "tvg_id": "CCTV8K",
-        "epg_id": "CCTV8",
+        "epg_id": "CCTV8K",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/CCTV8K.png",
         "notes": ""
     },
@@ -1379,7 +1379,7 @@
         "display_name": "山西影视",
         "category": "local",
         "tvg_id": "山西影视",
-        "epg_id": null,
+        "epg_id": "山西影视",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png",
         "priority": 60,
         "notes": "long-tail"
@@ -1809,7 +1809,7 @@
         "display_name": "海南自贸",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "海南自贸",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1859,7 +1859,7 @@
         "display_name": "热播剧场",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "热播剧场",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -2009,7 +2009,7 @@
         "display_name": "经典电影",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "经典电影",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
