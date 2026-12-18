@@ -1489,7 +1489,7 @@
         "display_name": "无锡娱乐",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "无锡娱乐",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1499,7 +1499,7 @@
         "display_name": "无锡生活",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "无锡生活",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1509,7 +1509,7 @@
         "display_name": "无锡经济",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "无锡经济",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1609,7 +1609,7 @@
         "display_name": "江苏影视",
         "category": "local",
         "tvg_id": "江苏影视",
-        "epg_id": null,
+        "epg_id": "江苏影视",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8%A7%86.png",
         "priority": 60,
         "notes": "long-tail"
