@@ -1,7 +1,7 @@
 # Oasisic-IPTV EPG 缺口清单（自动生成，勿手改）
 # 格式：标准名 | 分类 | 原因（upstream-missing = 上游无此频道；upstream-no-programme = 有频道条目但无节目单）
-# 生成时间：2026-12-21 00:53:50
-# 覆盖率：225/257 = 87.5%
+# 生成时间：2026-12-22 02:59:22
+# 覆盖率：221/257 = 86.0%
 
 广州综合 | local | upstream-missing
 广州影视 | local | upstream-missing
@@ -32,6 +32,10 @@ J2 | gangtai | upstream-missing
 宁夏少儿 | local | upstream-missing
 宁夏经济 | local | upstream-missing
 山西文体生活 | local | upstream-missing
+山西社会与法治 | local | upstream-missing
 广州竞赛 | local | upstream-missing
-河源公共 | local | upstream-missing
+杭州影视 | local | upstream-missing
+甘肃文化影视 | local | upstream-missing
 石家庄都市 | local | upstream-missing
+福建少儿 | local | upstream-missing
+风云足球 | sports | upstream-missing
