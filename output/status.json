@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 10:12:13",
+  "generated_at": "2026-12-25 10:07:52",
   "timezone": "Asia/Shanghai",
   "sources": {
     "enabled": 28,
@@ -11,11 +11,11 @@
     "catalog": 250,
     "backup": 667,
     "more": 3000,
-    "radio": 451,
+    "radio": 406,
     "lite": 112
   },
-  "more_candidates": 9956,
-  "more_dropped": 6956,
+  "more_candidates": 9292,
+  "more_dropped": 6292,
   "logo": {
     "main_total": 250,
     "main_with_logo": 183
