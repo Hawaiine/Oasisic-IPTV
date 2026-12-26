@@ -1379,7 +1379,7 @@
         "display_name": "山西影视",
         "category": "local",
         "tvg_id": "山西影视",
-        "epg_id": "山西影视",
+        "epg_id": "586651",
         "tvg_logo": "https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png",
         "priority": 60,
         "notes": "long-tail"
@@ -1729,7 +1729,7 @@
         "display_name": "河源公共",
         "category": "local",
         "tvg_id": "",
-        "epg_id": "河源公共",
+        "epg_id": "592537",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
