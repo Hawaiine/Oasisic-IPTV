@@ -1529,7 +1529,7 @@
         "display_name": "杭州影视",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "杭州影视",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
@@ -1889,7 +1889,7 @@
         "display_name": "甘肃文化影视",
         "category": "local",
         "tvg_id": "",
-        "epg_id": null,
+        "epg_id": "甘肃文化影视",
         "tvg_logo": "",
         "priority": 60,
         "notes": "long-tail"
