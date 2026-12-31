@@ -17,7 +17,7 @@ CCTV-14 少儿,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88
 CCTV-15 音乐,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?
 CCTV-16 奥林匹克,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227002/1.m3u8?
 CCTV-17 农业农村,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?
-CCTV-4K 超高清,http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
+CCTV-4K 超高清,http://p.ytelc.com/169l/0/cctv.php?id=cctv4k
 CCTV-8K 超高清,http://3501776.xyz:35455/gaoma/cctv8k_36m.m3u8
 CCTV-世界地理,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
 CCTV-卫生健康,http://nas.hssvm.com:8888/udp/225.1.1.210:5002
@@ -66,7 +66,7 @@ CGTN阿语,https://0472.org/hls/cgtna.m3u8
 河南卫视,http://gslbserv.itv.cmvideo.cn/5000000011000031119/1.m3u8?channel-id=bestzb&Contentid=5000000011000031119&livemode=1&stbId=3
 浙江卫视,http://gslbserv.itv.cmvideo.cn/1000000001000014260/1.m3u8?channel-id=ystenlive&Contentid=1000000001000014260&livemode=1&stbId=3
 海南卫视,http://gslbserv.itv.cmvideo.cn/5000000004000006211/1.m3u8?channel-id=bestzb&Contentid=5000000004000006211&livemode=1&stbId=3
-海峡卫视,http://8.138.7.223/tv/hxws.m3u8
+海峡卫视,http://t.061899.xyz/tl/tl.php?id=hxws
 深圳卫视,http://gslbserv.itv.cmvideo.cn/1000000005000265028/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265028&livemode=1&stbId=3
 湖北卫视,http://gslbserv.itv.cmvideo.cn/1000000001000024621/1.m3u8?channel-id=ystenlive&Contentid=1000000001000024621&livemode=1&stbId=3
 湖南卫视,http://gslbserv.itv.cmvideo.cn/1000000005000265024/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265024&livemode=1&stbId=3
